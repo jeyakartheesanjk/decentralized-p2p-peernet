@@ -1,0 +1,7 @@
+date: 2026-12-16
+macOS 27.3
+chip: Apple M1 Pro
+cores: 10
+ram_gb: 16
+python3: Python 3.14.0
+python3 (harness, demos): 3.14.0

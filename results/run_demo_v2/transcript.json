@@ -1,0 +1,522 @@
+[
+ [
+  0.02,
+  "shell",
+  "$ python3 -m py_compile peernet_v2.py && echo compiled OK"
+ ],
+ [
+  0.09,
+  "shell",
+  "compiled OK"
+ ],
+ [
+  0.395,
+  "node 7001",
+  "$ python3 peernet_v2.py --port 7001"
+ ],
+ [
+  0.47,
+  "node 7001",
+  "[node] Listening on 127.0.0.1:7001"
+ ],
+ [
+  0.47,
+  "node 7001",
+  ""
+ ],
+ [
+  0.47,
+  "node 7001",
+  "Commands:"
+ ],
+ [
+  0.47,
+  "node 7001",
+  "  peers                 show known peers"
+ ],
+ [
+  0.47,
+  "node 7001",
+  "  put PATH              publish a small file"
+ ],
+ [
+  0.47,
+  "node 7001",
+  "  get SHA256            search for content (waits up to 5 s)"
+ ],
+ [
+  0.47,
+  "node 7001",
+  "  quit                  stop this node"
+ ],
+ [
+  0.47,
+  "node 7001",
+  ""
+ ],
+ [
+  1.403,
+  "node 7002",
+  "$ python3 peernet_v2.py --port 7002 --bootstrap 127.0.0.1:7001"
+ ],
+ [
+  1.479,
+  "node 7002",
+  "[node] Listening on 127.0.0.1:7002"
+ ],
+ [
+  1.484,
+  "node 7002",
+  "[node] Joined through 127.0.0.1:7001"
+ ],
+ [
+  1.484,
+  "node 7002",
+  ""
+ ],
+ [
+  1.484,
+  "node 7002",
+  "Commands:"
+ ],
+ [
+  1.484,
+  "node 7002",
+  "  peers                 show known peers"
+ ],
+ [
+  1.484,
+  "node 7002",
+  "  put PATH              publish a small file"
+ ],
+ [
+  1.484,
+  "node 7002",
+  "  get SHA256            search for content (waits up to 5 s)"
+ ],
+ [
+  1.484,
+  "node 7002",
+  "  quit                  stop this node"
+ ],
+ [
+  1.484,
+  "node 7002",
+  ""
+ ],
+ [
+  2.411,
+  "node 7003",
+  "$ python3 peernet_v2.py --port 7003 --bootstrap 127.0.0.1:7002"
+ ],
+ [
+  2.508,
+  "node 7003",
+  "[node] Listening on 127.0.0.1:7003"
+ ],
+ [
+  2.512,
+  "node 7003",
+  "[node] Joined through 127.0.0.1:7002"
+ ],
+ [
+  2.512,
+  "node 7003",
+  ""
+ ],
+ [
+  2.512,
+  "node 7003",
+  "Commands:"
+ ],
+ [
+  2.512,
+  "node 7003",
+  "  peers                 show known peers"
+ ],
+ [
+  2.512,
+  "node 7003",
+  "  put PATH              publish a small file"
+ ],
+ [
+  2.512,
+  "node 7003",
+  "  get SHA256            search for content (waits up to 5 s)"
+ ],
+ [
+  2.512,
+  "node 7003",
+  "  quit                  stop this node"
+ ],
+ [
+  2.512,
+  "node 7003",
+  ""
+ ],
+ [
+  3.425,
+  "node 7001",
+  "peernet> peers"
+ ],
+ [
+  3.426,
+  "node 7001",
+  "  127.0.0.1:7002"
+ ],
+ [
+  3.426,
+  "node 7001",
+  "  127.0.0.1:7003"
+ ],
+ [
+  4.23,
+  "node 7002",
+  "peernet> peers"
+ ],
+ [
+  4.23,
+  "node 7002",
+  "  127.0.0.1:7001"
+ ],
+ [
+  4.23,
+  "node 7002",
+  "  127.0.0.1:7003"
+ ],
+ [
+  5.036,
+  "node 7003",
+  "peernet> peers"
+ ],
+ [
+  5.037,
+  "node 7003",
+  "  127.0.0.1:7001"
+ ],
+ [
+  5.037,
+  "node 7003",
+  "  127.0.0.1:7002"
+ ],
+ [
+  5.839,
+  "shell",
+  "$ echo \"Hello from a decentralized peer network.\" > hello.txt"
+ ],
+ [
+  6.162,
+  "node 7001",
+  "peernet> put hello.txt"
+ ],
+ [
+  6.17,
+  "node 7002",
+  "[store] Replicated content 1d2760953a78c8237b0444e0252d59cbf3cb5be3a5d3562370a695cbfb8eb50f"
+ ],
+ [
+  6.17,
+  "node 7003",
+  "[store] Replicated content 1d2760953a78c8237b0444e0252d59cbf3cb5be3a5d3562370a695cbfb8eb50f"
+ ],
+ [
+  6.17,
+  "node 7001",
+  "[publish] Stored locally: 1d2760953a78c8237b0444e0252d59cbf3cb5be3a5d3562370a695cbfb8eb50f"
+ ],
+ [
+  6.17,
+  "node 7001",
+  "[publish] Replication message sent to known peers"
+ ],
+ [
+  9.167,
+  "shell",
+  "$ ls peer-data-7001"
+ ],
+ [
+  9.193,
+  "shell",
+  "1d2760953a78c8237b0444e0252d59cbf3cb5be3a5d3562370a695cbfb8eb50f"
+ ],
+ [
+  9.493,
+  "shell",
+  "$ ls peer-data-7002"
+ ],
+ [
+  9.517,
+  "shell",
+  "1d2760953a78c8237b0444e0252d59cbf3cb5be3a5d3562370a695cbfb8eb50f"
+ ],
+ [
+  9.822,
+  "shell",
+  "$ ls peer-data-7003"
+ ],
+ [
+  9.849,
+  "shell",
+  "1d2760953a78c8237b0444e0252d59cbf3cb5be3a5d3562370a695cbfb8eb50f"
+ ],
+ [
+  10.152,
+  "shell",
+  "$ sha256sum peer-data-7001/1d2760953a78c8237b0444e0252d59cbf3cb5be3a5d3562370a695cbfb8eb50f"
+ ],
+ [
+  10.177,
+  "shell",
+  "1d2760953a78c8237b0444e0252d59cbf3cb5be3a5d3562370a695cbfb8eb50f  peer-data-7001/1d2760953a78c8237b0444e0252d59cbf3cb5be3a5d3562370a695cbfb8eb50f"
+ ],
+ [
+  10.482,
+  "shell",
+  "$ sha256sum peer-data-7002/1d2760953a78c8237b0444e0252d59cbf3cb5be3a5d3562370a695cbfb8eb50f"
+ ],
+ [
+  10.504,
+  "shell",
+  "1d2760953a78c8237b0444e0252d59cbf3cb5be3a5d3562370a695cbfb8eb50f  peer-data-7002/1d2760953a78c8237b0444e0252d59cbf3cb5be3a5d3562370a695cbfb8eb50f"
+ ],
+ [
+  10.809,
+  "shell",
+  "$ sha256sum peer-data-7003/1d2760953a78c8237b0444e0252d59cbf3cb5be3a5d3562370a695cbfb8eb50f"
+ ],
+ [
+  10.831,
+  "shell",
+  "1d2760953a78c8237b0444e0252d59cbf3cb5be3a5d3562370a695cbfb8eb50f  peer-data-7003/1d2760953a78c8237b0444e0252d59cbf3cb5be3a5d3562370a695cbfb8eb50f"
+ ],
+ [
+  11.137,
+  "node 7003",
+  "peernet> quit"
+ ],
+ [
+  11.18,
+  "node 7003",
+  "[node] Stopped"
+ ],
+ [
+  12.14,
+  "shell",
+  "$ rm peer-data-7003/1d2760953a78c8237b0444e0252d59cbf3cb5be3a5d3562370a695cbfb8eb50f"
+ ],
+ [
+  12.469,
+  "shell",
+  "$ ls peer-data-7003"
+ ],
+ [
+  12.797,
+  "node 7003",
+  "$ python3 peernet_v2.py --port 7003 --bootstrap 127.0.0.1:7002"
+ ],
+ [
+  12.893,
+  "node 7003",
+  "[node] Listening on 127.0.0.1:7003"
+ ],
+ [
+  12.897,
+  "node 7003",
+  "[node] Joined through 127.0.0.1:7002"
+ ],
+ [
+  12.897,
+  "node 7003",
+  ""
+ ],
+ [
+  12.897,
+  "node 7003",
+  "Commands:"
+ ],
+ [
+  12.897,
+  "node 7003",
+  "  peers                 show known peers"
+ ],
+ [
+  12.897,
+  "node 7003",
+  "  put PATH              publish a small file"
+ ],
+ [
+  12.897,
+  "node 7003",
+  "  get SHA256            search for content (waits up to 5 s)"
+ ],
+ [
+  12.897,
+  "node 7003",
+  "  quit                  stop this node"
+ ],
+ [
+  12.897,
+  "node 7003",
+  ""
+ ],
+ [
+  13.808,
+  "node 7003",
+  "peernet> peers"
+ ],
+ [
+  13.809,
+  "node 7003",
+  "  127.0.0.1:7001"
+ ],
+ [
+  13.809,
+  "node 7003",
+  "  127.0.0.1:7002"
+ ],
+ [
+  14.611,
+  "node 7003",
+  "peernet> get 1d2760953a78c8237b0444e0252d59cbf3cb5be3a5d3562370a695cbfb8eb50f"
+ ],
+ [
+  14.611,
+  "node 7003",
+  "[find] Searching peers for 1d2760953a78c8237b0444e0252d59cbf3cb5be3a5d3562370a695cbfb8eb50f"
+ ],
+ [
+  14.615,
+  "node 7002",
+  "[find] Served 1d2760953a78c8237b0444e0252d59cbf3cb5be3a5d3562370a695cbfb8eb50f to origin"
+ ],
+ [
+  14.616,
+  "node 7003",
+  ""
+ ],
+ [
+  14.616,
+  "node 7003",
+  "[data] Received and verified: downloads/1d2760953a78c8237b0444e0252d59cbf3cb5be3a5d3562370a695cbfb8eb50f (from 127.0.0.1:7001)"
+ ],
+ [
+  14.616,
+  "node 7003",
+  "[find] Found and verified 1d2760953a78c8237b0444e0252d59cbf3cb5be3a5d3562370a695cbfb8eb50f"
+ ],
+ [
+  14.616,
+  "node 7001",
+  "[find] Served 1d2760953a78c8237b0444e0252d59cbf3cb5be3a5d3562370a695cbfb8eb50f to origin"
+ ],
+ [
+  20.616,
+  "shell",
+  "$ ls downloads"
+ ],
+ [
+  20.645,
+  "shell",
+  "1d2760953a78c8237b0444e0252d59cbf3cb5be3a5d3562370a695cbfb8eb50f"
+ ],
+ [
+  20.948,
+  "shell",
+  "$ sha256sum downloads/1d2760953a78c8237b0444e0252d59cbf3cb5be3a5d3562370a695cbfb8eb50f"
+ ],
+ [
+  20.973,
+  "shell",
+  "1d2760953a78c8237b0444e0252d59cbf3cb5be3a5d3562370a695cbfb8eb50f  downloads/1d2760953a78c8237b0444e0252d59cbf3cb5be3a5d3562370a695cbfb8eb50f"
+ ],
+ [
+  21.281,
+  "node 7001",
+  "peernet> quit"
+ ],
+ [
+  21.631,
+  "node 7001",
+  "[node] Stopped"
+ ],
+ [
+  22.285,
+  "shell",
+  "$ echo \"Published after node 7001 went offline.\" > after.txt"
+ ],
+ [
+  22.606,
+  "node 7002",
+  "peernet> put after.txt"
+ ],
+ [
+  22.609,
+  "node 7002",
+  "[peer] Could not contact 127.0.0.1:7001"
+ ],
+ [
+  22.611,
+  "node 7003",
+  "[store] Replicated content 358a673b1f1e4596ca02664bebe1fc59902a4561e90314b01b2fde62445d94ff"
+ ],
+ [
+  22.612,
+  "node 7003",
+  "[peer] Could not contact 127.0.0.1:7001"
+ ],
+ [
+  22.612,
+  "node 7002",
+  "[publish] Stored locally: 358a673b1f1e4596ca02664bebe1fc59902a4561e90314b01b2fde62445d94ff"
+ ],
+ [
+  22.612,
+  "node 7002",
+  "[publish] Replication message sent to known peers"
+ ],
+ [
+  26.612,
+  "node 7002",
+  "peernet> quit"
+ ],
+ [
+  26.636,
+  "node 7002",
+  "[node] Stopped"
+ ],
+ [
+  27.617,
+  "node 7003",
+  "peernet> get 6d637e5a2eb1106e6496a1ca7c53d391267051e9b41982bb2d56e73dacbc0ae8"
+ ],
+ [
+  27.618,
+  "node 7003",
+  "[find] Searching peers for 6d637e5a2eb1106e6496a1ca7c53d391267051e9b41982bb2d56e73dacbc0ae8"
+ ],
+ [
+  27.62,
+  "node 7003",
+  "[peer] Could not contact 127.0.0.1:7001"
+ ],
+ [
+  27.62,
+  "node 7003",
+  "[peer] Could not contact 127.0.0.1:7002"
+ ],
+ [
+  32.621,
+  "node 7003",
+  "[find] Timed out after 5 s: no reachable peer has 6d637e5a2eb1106e6496a1ca7c53d391267051e9b41982bb2d56e73dacbc0ae8"
+ ],
+ [
+  35.623,
+  "node 7003",
+  "peernet> quit"
+ ],
+ [
+  35.644,
+  "node 7003",
+  "[node] Stopped"
+ ]
+]

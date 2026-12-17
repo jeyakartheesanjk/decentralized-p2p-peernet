@@ -1,0 +1,96 @@
+{
+  "version": "v2",
+  "python": "Python 3.14.0",
+  "peers_after_join": {
+    "node 7001": [
+      "127.0.0.1:7002",
+      "127.0.0.1:7003"
+    ],
+    "node 7002": [
+      "127.0.0.1:7001",
+      "127.0.0.1:7003"
+    ],
+    "node 7003": [
+      "127.0.0.1:7001",
+      "127.0.0.1:7002"
+    ]
+  },
+  "content_id": "1d2760953a78c8237b0444e0252d59cbf3cb5be3a5d3562370a695cbfb8eb50f",
+  "sha256_of_hello_txt": "1d2760953a78c8237b0444e0252d59cbf3cb5be3a5d3562370a695cbfb8eb50f",
+  "store_lines_after_put": {
+    "node 7001": 0,
+    "node 7002": 1,
+    "node 7003": 1
+  },
+  "dirs_after_put": {
+    "__pycache__": [
+      "peernet_v2.cpython-314.pyc"
+    ],
+    "peer-data-7001": [
+      "1d2760953a78c8237b0444e0252d59cbf3cb5be3a5d3562370a695cbfb8eb50f"
+    ],
+    "peer-data-7002": [
+      "1d2760953a78c8237b0444e0252d59cbf3cb5be3a5d3562370a695cbfb8eb50f"
+    ],
+    "peer-data-7003": [
+      "1d2760953a78c8237b0444e0252d59cbf3cb5be3a5d3562370a695cbfb8eb50f"
+    ]
+  },
+  "peers_7003_after_restart": [
+    "127.0.0.1:7001",
+    "127.0.0.1:7002"
+  ],
+  "get_output_7003": [
+    "[find] Searching peers for 1d2760953a78c8237b0444e0252d59cbf3cb5be3a5d3562370a695cbfb8eb50f",
+    "",
+    "[data] Received and verified: downloads/1d2760953a78c8237b0444e0252d59cbf3cb5be3a5d3562370a695cbfb8eb50f (from 127.0.0.1:7001)",
+    "[find] Found and verified 1d2760953a78c8237b0444e0252d59cbf3cb5be3a5d3562370a695cbfb8eb50f"
+  ],
+  "data_lines_7003": 1,
+  "served_by": {
+    "node 7001": 1,
+    "node 7002": 1
+  },
+  "downloads": [
+    "1d2760953a78c8237b0444e0252d59cbf3cb5be3a5d3562370a695cbfb8eb50f"
+  ],
+  "demo3_put_on_7002": {
+    "content_id": "358a673b1f1e4596ca02664bebe1fc59902a4561e90314b01b2fde62445d94ff",
+    "out_7002": [
+      "[peer] Could not contact 127.0.0.1:7001",
+      "[publish] Stored locally: 358a673b1f1e4596ca02664bebe1fc59902a4561e90314b01b2fde62445d94ff",
+      "[publish] Replication message sent to known peers"
+    ],
+    "out_7003": [
+      "[store] Replicated content 358a673b1f1e4596ca02664bebe1fc59902a4561e90314b01b2fde62445d94ff",
+      "[peer] Could not contact 127.0.0.1:7001"
+    ],
+    "7003_has_it": true
+  },
+  "demo3_get_with_7001_7002_down": [
+    "[find] Searching peers for 6d637e5a2eb1106e6496a1ca7c53d391267051e9b41982bb2d56e73dacbc0ae8",
+    "[peer] Could not contact 127.0.0.1:7001",
+    "[peer] Could not contact 127.0.0.1:7002",
+    "[find] Timed out after 5 s: no reachable peer has 6d637e5a2eb1106e6496a1ca7c53d391267051e9b41982bb2d56e73dacbc0ae8"
+  ],
+  "final_dirs": {
+    "__pycache__": [
+      "peernet_v2.cpython-314.pyc"
+    ],
+    "downloads": [
+      "1d2760953a78c8237b0444e0252d59cbf3cb5be3a5d3562370a695cbfb8eb50f"
+    ],
+    "peer-data-7001": [
+      "1d2760953a78c8237b0444e0252d59cbf3cb5be3a5d3562370a695cbfb8eb50f"
+    ],
+    "peer-data-7002": [
+      "1d2760953a78c8237b0444e0252d59cbf3cb5be3a5d3562370a695cbfb8eb50f",
+      "358a673b1f1e4596ca02664bebe1fc59902a4561e90314b01b2fde62445d94ff"
+    ],
+    "peer-data-7003": [
+      "1d2760953a78c8237b0444e0252d59cbf3cb5be3a5d3562370a695cbfb8eb50f",
+      "358a673b1f1e4596ca02664bebe1fc59902a4561e90314b01b2fde62445d94ff"
+    ]
+  },
+  "literal_backslash_n_lines": []
+}

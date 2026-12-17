@@ -1,0 +1,482 @@
+[
+  {
+    "N": 50,
+    "seed": 42,
+    "fanout": 4,
+    "found": 9,
+    "asks": 10,
+    "FIND_messages_avg": 200.7,
+    "per_ask": [
+      {
+        "found": true,
+        "hops_to_owner": 2,
+        "owner_in_degree": 11,
+        "owner_got_find": true,
+        "FIND_messages": 196
+      },
+      {
+        "found": true,
+        "hops_to_owner": 1,
+        "owner_in_degree": 11,
+        "owner_got_find": true,
+        "FIND_messages": 172
+      },
+      {
+        "found": true,
+        "hops_to_owner": 2,
+        "owner_in_degree": 11,
+        "owner_got_find": true,
+        "FIND_messages": 195
+      },
+      {
+        "found": true,
+        "hops_to_owner": 2,
+        "owner_in_degree": 11,
+        "owner_got_find": true,
+        "FIND_messages": 192
+      },
+      {
+        "found": true,
+        "hops_to_owner": 2,
+        "owner_in_degree": 11,
+        "owner_got_find": true,
+        "FIND_messages": 196
+      },
+      {
+        "found": true,
+        "hops_to_owner": 2,
+        "owner_in_degree": 11,
+        "owner_got_find": true,
+        "FIND_messages": 200
+      },
+      {
+        "found": false,
+        "hops_to_owner": 2,
+        "owner_in_degree": 11,
+        "owner_got_find": false,
+        "FIND_messages": 232
+      },
+      {
+        "found": true,
+        "hops_to_owner": 3,
+        "owner_in_degree": 11,
+        "owner_got_find": true,
+        "FIND_messages": 256
+      },
+      {
+        "found": true,
+        "hops_to_owner": 2,
+        "owner_in_degree": 11,
+        "owner_got_find": true,
+        "FIND_messages": 188
+      },
+      {
+        "found": true,
+        "hops_to_owner": 3,
+        "owner_in_degree": 11,
+        "owner_got_find": true,
+        "FIND_messages": 180
+      }
+    ]
+  },
+  {
+    "N": 50,
+    "seed": 43,
+    "fanout": 4,
+    "found": 6,
+    "asks": 10,
+    "FIND_messages_avg": 205.4,
+    "per_ask": [
+      {
+        "found": true,
+        "hops_to_owner": 2,
+        "owner_in_degree": 2,
+        "owner_got_find": true,
+        "FIND_messages": 188
+      },
+      {
+        "found": false,
+        "hops_to_owner": 3,
+        "owner_in_degree": 2,
+        "owner_got_find": false,
+        "FIND_messages": 220
+      },
+      {
+        "found": true,
+        "hops_to_owner": 3,
+        "owner_in_degree": 2,
+        "owner_got_find": true,
+        "FIND_messages": 211
+      },
+      {
+        "found": false,
+        "hops_to_owner": 3,
+        "owner_in_degree": 2,
+        "owner_got_find": false,
+        "FIND_messages": 184
+      },
+      {
+        "found": true,
+        "hops_to_owner": 3,
+        "owner_in_degree": 2,
+        "owner_got_find": true,
+        "FIND_messages": 203
+      },
+      {
+        "found": true,
+        "hops_to_owner": 3,
+        "owner_in_degree": 2,
+        "owner_got_find": true,
+        "FIND_messages": 248
+      },
+      {
+        "found": true,
+        "hops_to_owner": 2,
+        "owner_in_degree": 2,
+        "owner_got_find": true,
+        "FIND_messages": 200
+      },
+      {
+        "found": false,
+        "hops_to_owner": 3,
+        "owner_in_degree": 2,
+        "owner_got_find": false,
+        "FIND_messages": 188
+      },
+      {
+        "found": true,
+        "hops_to_owner": 3,
+        "owner_in_degree": 2,
+        "owner_got_find": true,
+        "FIND_messages": 204
+      },
+      {
+        "found": false,
+        "hops_to_owner": 2,
+        "owner_in_degree": 2,
+        "owner_got_find": false,
+        "FIND_messages": 208
+      }
+    ]
+  },
+  {
+    "N": 50,
+    "seed": 44,
+    "fanout": 4,
+    "found": 7,
+    "asks": 10,
+    "FIND_messages_avg": 202.4,
+    "per_ask": [
+      {
+        "found": true,
+        "hops_to_owner": 2,
+        "owner_in_degree": 6,
+        "owner_got_find": true,
+        "FIND_messages": 208
+      },
+      {
+        "found": true,
+        "hops_to_owner": 2,
+        "owner_in_degree": 6,
+        "owner_got_find": true,
+        "FIND_messages": 228
+      },
+      {
+        "found": false,
+        "hops_to_owner": 2,
+        "owner_in_degree": 6,
+        "owner_got_find": false,
+        "FIND_messages": 196
+      },
+      {
+        "found": true,
+        "hops_to_owner": 2,
+        "owner_in_degree": 6,
+        "owner_got_find": true,
+        "FIND_messages": 228
+      },
+      {
+        "found": true,
+        "hops_to_owner": 2,
+        "owner_in_degree": 6,
+        "owner_got_find": true,
+        "FIND_messages": 240
+      },
+      {
+        "found": true,
+        "hops_to_owner": 2,
+        "owner_in_degree": 6,
+        "owner_got_find": true,
+        "FIND_messages": 231
+      },
+      {
+        "found": false,
+        "hops_to_owner": 2,
+        "owner_in_degree": 6,
+        "owner_got_find": false,
+        "FIND_messages": 153
+      },
+      {
+        "found": true,
+        "hops_to_owner": 2,
+        "owner_in_degree": 6,
+        "owner_got_find": true,
+        "FIND_messages": 176
+      },
+      {
+        "found": false,
+        "hops_to_owner": 2,
+        "owner_in_degree": 6,
+        "owner_got_find": false,
+        "FIND_messages": 192
+      },
+      {
+        "found": true,
+        "hops_to_owner": 2,
+        "owner_in_degree": 6,
+        "owner_got_find": true,
+        "FIND_messages": 172
+      }
+    ]
+  },
+  {
+    "N": 50,
+    "seed": 42,
+    "fanout": null,
+    "found": 10,
+    "asks": 10,
+    "FIND_messages_avg": 904.1,
+    "per_ask": [
+      {
+        "found": true,
+        "hops_to_owner": 2,
+        "owner_in_degree": 8,
+        "owner_got_find": true,
+        "FIND_messages": 816
+      },
+      {
+        "found": true,
+        "hops_to_owner": 2,
+        "owner_in_degree": 8,
+        "owner_got_find": true,
+        "FIND_messages": 1061
+      },
+      {
+        "found": true,
+        "hops_to_owner": 2,
+        "owner_in_degree": 8,
+        "owner_got_find": true,
+        "FIND_messages": 870
+      },
+      {
+        "found": true,
+        "hops_to_owner": 2,
+        "owner_in_degree": 8,
+        "owner_got_find": true,
+        "FIND_messages": 895
+      },
+      {
+        "found": true,
+        "hops_to_owner": 2,
+        "owner_in_degree": 8,
+        "owner_got_find": true,
+        "FIND_messages": 948
+      },
+      {
+        "found": true,
+        "hops_to_owner": 2,
+        "owner_in_degree": 8,
+        "owner_got_find": true,
+        "FIND_messages": 929
+      },
+      {
+        "found": true,
+        "hops_to_owner": 2,
+        "owner_in_degree": 8,
+        "owner_got_find": true,
+        "FIND_messages": 833
+      },
+      {
+        "found": true,
+        "hops_to_owner": 2,
+        "owner_in_degree": 8,
+        "owner_got_find": true,
+        "FIND_messages": 846
+      },
+      {
+        "found": true,
+        "hops_to_owner": 2,
+        "owner_in_degree": 8,
+        "owner_got_find": true,
+        "FIND_messages": 859
+      },
+      {
+        "found": true,
+        "hops_to_owner": 2,
+        "owner_in_degree": 8,
+        "owner_got_find": true,
+        "FIND_messages": 984
+      }
+    ]
+  },
+  {
+    "N": 50,
+    "seed": 43,
+    "fanout": null,
+    "found": 10,
+    "asks": 10,
+    "FIND_messages_avg": 833.6,
+    "per_ask": [
+      {
+        "found": true,
+        "hops_to_owner": 2,
+        "owner_in_degree": 4,
+        "owner_got_find": true,
+        "FIND_messages": 897
+      },
+      {
+        "found": true,
+        "hops_to_owner": 3,
+        "owner_in_degree": 4,
+        "owner_got_find": true,
+        "FIND_messages": 814
+      },
+      {
+        "found": true,
+        "hops_to_owner": 3,
+        "owner_in_degree": 4,
+        "owner_got_find": true,
+        "FIND_messages": 888
+      },
+      {
+        "found": true,
+        "hops_to_owner": 2,
+        "owner_in_degree": 4,
+        "owner_got_find": true,
+        "FIND_messages": 810
+      },
+      {
+        "found": true,
+        "hops_to_owner": 3,
+        "owner_in_degree": 4,
+        "owner_got_find": true,
+        "FIND_messages": 948
+      },
+      {
+        "found": true,
+        "hops_to_owner": 3,
+        "owner_in_degree": 4,
+        "owner_got_find": true,
+        "FIND_messages": 744
+      },
+      {
+        "found": true,
+        "hops_to_owner": 3,
+        "owner_in_degree": 4,
+        "owner_got_find": true,
+        "FIND_messages": 868
+      },
+      {
+        "found": true,
+        "hops_to_owner": 3,
+        "owner_in_degree": 4,
+        "owner_got_find": true,
+        "FIND_messages": 768
+      },
+      {
+        "found": true,
+        "hops_to_owner": 3,
+        "owner_in_degree": 4,
+        "owner_got_find": true,
+        "FIND_messages": 751
+      },
+      {
+        "found": true,
+        "hops_to_owner": 2,
+        "owner_in_degree": 4,
+        "owner_got_find": true,
+        "FIND_messages": 848
+      }
+    ]
+  },
+  {
+    "N": 50,
+    "seed": 44,
+    "fanout": null,
+    "found": 10,
+    "asks": 10,
+    "FIND_messages_avg": 854.5,
+    "per_ask": [
+      {
+        "found": true,
+        "hops_to_owner": 2,
+        "owner_in_degree": 1,
+        "owner_got_find": true,
+        "FIND_messages": 907
+      },
+      {
+        "found": true,
+        "hops_to_owner": 3,
+        "owner_in_degree": 1,
+        "owner_got_find": true,
+        "FIND_messages": 834
+      },
+      {
+        "found": true,
+        "hops_to_owner": 3,
+        "owner_in_degree": 1,
+        "owner_got_find": true,
+        "FIND_messages": 865
+      },
+      {
+        "found": true,
+        "hops_to_owner": 2,
+        "owner_in_degree": 1,
+        "owner_got_find": true,
+        "FIND_messages": 938
+      },
+      {
+        "found": true,
+        "hops_to_owner": 2,
+        "owner_in_degree": 1,
+        "owner_got_find": true,
+        "FIND_messages": 815
+      },
+      {
+        "found": true,
+        "hops_to_owner": 2,
+        "owner_in_degree": 1,
+        "owner_got_find": true,
+        "FIND_messages": 823
+      },
+      {
+        "found": true,
+        "hops_to_owner": 2,
+        "owner_in_degree": 1,
+        "owner_got_find": true,
+        "FIND_messages": 905
+      },
+      {
+        "found": true,
+        "hops_to_owner": 2,
+        "owner_in_degree": 1,
+        "owner_got_find": true,
+        "FIND_messages": 838
+      },
+      {
+        "found": true,
+        "hops_to_owner": 3,
+        "owner_in_degree": 1,
+        "owner_got_find": true,
+        "FIND_messages": 822
+      },
+      {
+        "found": true,
+        "hops_to_owner": 2,
+        "owner_in_degree": 1,
+        "owner_got_find": true,
+        "FIND_messages": 798
+      }
+    ]
+  }
+]

@@ -1,0 +1,6 @@
+gossip {"N": 50, "seed": 42, "fanout": 4, "found": 9, "asks": 10, "FIND_messages_avg": 200.7}
+gossip {"N": 50, "seed": 43, "fanout": 4, "found": 6, "asks": 10, "FIND_messages_avg": 205.4}
+gossip {"N": 50, "seed": 44, "fanout": 4, "found": 7, "asks": 10, "FIND_messages_avg": 202.4}
+gossip {"N": 50, "seed": 42, "fanout": null, "found": 10, "asks": 10, "FIND_messages_avg": 904.1}
+gossip {"N": 50, "seed": 43, "fanout": null, "found": 10, "asks": 10, "FIND_messages_avg": 833.6}
+gossip {"N": 50, "seed": 44, "fanout": null, "found": 10, "asks": 10, "FIND_messages_avg": 854.5}

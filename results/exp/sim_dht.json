@@ -1,0 +1,54 @@
+{
+  "params": {
+    "k": 8,
+    "alpha": 3,
+    "id_bits": 64,
+    "flood_ttl": 4
+  },
+  "rows": [
+    {
+      "N": 50,
+      "trials": 40,
+      "flood_success": 38,
+      "flood_msgs_avg": 282.3,
+      "flood_nodes_reached_avg": 47.4,
+      "peer_table_median": 7,
+      "kad_success": 40,
+      "kad_rpcs_avg": 8.1,
+      "kad_table_median": 27
+    },
+    {
+      "N": 200,
+      "trials": 40,
+      "flood_success": 36,
+      "flood_msgs_avg": 977.0,
+      "flood_nodes_reached_avg": 153.2,
+      "peer_table_median": 9,
+      "kad_success": 40,
+      "kad_rpcs_avg": 9.7,
+      "kad_table_median": 44
+    },
+    {
+      "N": 1000,
+      "trials": 40,
+      "flood_success": 18,
+      "flood_msgs_avg": 3035.9,
+      "flood_nodes_reached_avg": 452.9,
+      "peer_table_median": 13,
+      "kad_success": 40,
+      "kad_rpcs_avg": 10.9,
+      "kad_table_median": 62
+    },
+    {
+      "N": 5000,
+      "trials": 40,
+      "flood_success": 7,
+      "flood_msgs_avg": 7419.7,
+      "flood_nodes_reached_avg": 1110.5,
+      "peer_table_median": 16,
+      "kad_success": 40,
+      "kad_rpcs_avg": 12.3,
+      "kad_table_median": 81
+    }
+  ]
+}

@@ -1,0 +1,687 @@
+{
+  "version": "v2",
+  "code": "jk-peernet-v2/peernet_v2.py",
+  "python": "3.14.0",
+  "echo": {
+    "ports": [
+      17100,
+      17101,
+      17102
+    ],
+    "peer_tables": {
+      "node1": [
+        17101,
+        17102
+      ],
+      "node2": [
+        17100,
+        17102
+      ],
+      "node3": [
+        17100,
+        17101
+      ]
+    },
+    "content_id": "1d2760953a78c8237b0444e0252d59cbf3cb5be3a5d3562370a695cbfb8eb50f",
+    "STORE_messages_for_one_put": 4,
+    "replicas": 3,
+    "store_log_lines": 4,
+    "note": "3 nodes need 2 deliveries; every extra STORE is an echo"
+  },
+  "duplicate_data": {
+    "FIND_messages": 2,
+    "DATA_messages_to_origin": 2,
+    "data_log_lines_at_origin": 2,
+    "origin_has_it": true
+  },
+  "tamper": {
+    "one_corrupt_replica": {
+      "DATA_messages": 1,
+      "origin_got_original": true
+    },
+    "all_replicas_corrupt": {
+      "DATA_messages": 0,
+      "origin_has_it": false
+    }
+  },
+  "outsider": {
+    "forged_DATA_wrong_bytes": {
+      "ok": false,
+      "error": "Not a member of this network (bad or missing network key)"
+    },
+    "unsolicited_DATA": {
+      "reply": {
+        "ok": false,
+        "error": "Not a member of this network (bad or missing network key)"
+      },
+      "written_to_downloads": false
+    },
+    "bulk_STORE": {
+      "files_sent": 8,
+      "bytes_each": 900000,
+      "bytes_on_disk_per_node": {
+        "node1": 0,
+        "node2": 0,
+        "node3": 0
+      },
+      "STORE_messages_forwarded": 0,
+      "fake_sender_port_9_added_as_peer": false
+    },
+    "member_unsolicited_DATA": {
+      "reply": {
+        "ok": false,
+        "error": "Unsolicited DATA: no pending request"
+      },
+      "written_to_downloads": false
+    },
+    "member_bulk_STORE": {
+      "files_sent": 30,
+      "bytes_each": 900000,
+      "accepted": 22,
+      "errors": {
+        "Storage quota reached": 8
+      },
+      "bytes_on_disk_node1": 19800000,
+      "quota": 20000000
+    }
+  },
+  "scale": [
+    {
+      "N": 5,
+      "ttl": 4,
+      "join_s": 0.01,
+      "peer_table_min": 2,
+      "peer_table_median": 4,
+      "peer_table_max": 4,
+      "put_s": 2.01,
+      "STORE_messages": 13,
+      "replicas": 5,
+      "replica_coverage": 1.0,
+      "find_asks": 4,
+      "find_success": 4,
+      "FIND_messages_avg": 13.0,
+      "duplicate_DATA": 1,
+      "could_not_contact_lines": 0,
+      "per_ask": [
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 13
+        },
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 13
+        },
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 13
+        },
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 13
+        }
+      ],
+      "nodes_reachable_from_publisher": 5
+    },
+    {
+      "N": 10,
+      "ttl": 4,
+      "join_s": 0.03,
+      "peer_table_min": 3,
+      "peer_table_median": 7,
+      "peer_table_max": 9,
+      "put_s": 2.03,
+      "STORE_messages": 61,
+      "replicas": 10,
+      "replica_coverage": 1.0,
+      "find_asks": 9,
+      "find_success": 9,
+      "FIND_messages_avg": 73.9,
+      "duplicate_DATA": 2,
+      "could_not_contact_lines": 0,
+      "per_ask": [
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 73
+        },
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 73
+        },
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 73
+        },
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 73
+        },
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 73
+        },
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 81
+        },
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 73
+        },
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 73
+        },
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 73
+        }
+      ],
+      "nodes_reachable_from_publisher": 10
+    },
+    {
+      "N": 20,
+      "ttl": 4,
+      "join_s": 0.03,
+      "peer_table_min": 3,
+      "peer_table_median": 11,
+      "peer_table_max": 19,
+      "put_s": 2.08,
+      "STORE_messages": 211,
+      "replicas": 20,
+      "replica_coverage": 1.0,
+      "find_asks": 10,
+      "find_success": 10,
+      "FIND_messages_avg": 391.8,
+      "duplicate_DATA": 6,
+      "could_not_contact_lines": 18,
+      "per_ask": [
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 355
+        },
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 461
+        },
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 401
+        },
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 337
+        },
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 337
+        },
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 477
+        },
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 337
+        },
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 337
+        },
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 389
+        },
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 487
+        }
+      ],
+      "nodes_reachable_from_publisher": 20
+    },
+    {
+      "N": 50,
+      "ttl": 4,
+      "join_s": 0.12,
+      "peer_table_min": 3,
+      "peer_table_median": 28,
+      "peer_table_max": 49,
+      "put_s": 2.4,
+      "STORE_messages": 1507,
+      "replicas": 50,
+      "replica_coverage": 1.0,
+      "find_asks": 10,
+      "find_success": 10,
+      "FIND_messages_avg": 2136.1,
+      "duplicate_DATA": 1,
+      "could_not_contact_lines": 5798,
+      "per_ask": [
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 3044
+        },
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 3193
+        },
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 2956
+        },
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 3050
+        },
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 3192
+        },
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 2146
+        },
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 1754
+        },
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 941
+        },
+        {
+          "hops_to_owner": 2,
+          "found": true,
+          "FIND_messages": 598
+        },
+        {
+          "hops_to_owner": 2,
+          "found": true,
+          "FIND_messages": 487
+        }
+      ],
+      "nodes_reachable_from_publisher": 50
+    }
+  ],
+  "ttl_sweep_N50": [
+    {
+      "N": 50,
+      "ttl": 1,
+      "join_s": 0.1,
+      "peer_table_min": 3,
+      "peer_table_median": 23,
+      "peer_table_max": 47,
+      "put_s": 2.09,
+      "STORE_messages": 305,
+      "replicas": 50,
+      "replica_coverage": 1.0,
+      "find_asks": 10,
+      "find_success": 10,
+      "FIND_messages_avg": 548.1,
+      "duplicate_DATA": 1,
+      "could_not_contact_lines": 35,
+      "per_ask": [
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 766
+        },
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 835
+        },
+        {
+          "hops_to_owner": 2,
+          "found": true,
+          "FIND_messages": 527
+        },
+        {
+          "hops_to_owner": 2,
+          "found": true,
+          "FIND_messages": 452
+        },
+        {
+          "hops_to_owner": 2,
+          "found": true,
+          "FIND_messages": 429
+        },
+        {
+          "hops_to_owner": 2,
+          "found": true,
+          "FIND_messages": 429
+        },
+        {
+          "hops_to_owner": 2,
+          "found": true,
+          "FIND_messages": 429
+        },
+        {
+          "hops_to_owner": 2,
+          "found": true,
+          "FIND_messages": 448
+        },
+        {
+          "hops_to_owner": 2,
+          "found": true,
+          "FIND_messages": 737
+        },
+        {
+          "hops_to_owner": 2,
+          "found": true,
+          "FIND_messages": 429
+        }
+      ],
+      "nodes_reachable_from_publisher": 50
+    },
+    {
+      "N": 50,
+      "ttl": 2,
+      "join_s": 0.1,
+      "peer_table_min": 3,
+      "peer_table_median": 23,
+      "peer_table_max": 38,
+      "put_s": 2.36,
+      "STORE_messages": 1122,
+      "replicas": 50,
+      "replica_coverage": 1.0,
+      "find_asks": 10,
+      "find_success": 8,
+      "FIND_messages_avg": 1934.3,
+      "duplicate_DATA": 1,
+      "could_not_contact_lines": 1238,
+      "per_ask": [
+        {
+          "hops_to_owner": 2,
+          "found": true,
+          "FIND_messages": 2080
+        },
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 1889
+        },
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 3182
+        },
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 1889
+        },
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 2044
+        },
+        {
+          "hops_to_owner": 2,
+          "found": true,
+          "FIND_messages": 1889
+        },
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 3051
+        },
+        {
+          "hops_to_owner": 1,
+          "found": false,
+          "FIND_messages": 1285
+        },
+        {
+          "hops_to_owner": 1,
+          "found": false,
+          "FIND_messages": 47
+        },
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 1987
+        }
+      ],
+      "nodes_reachable_from_publisher": 50
+    },
+    {
+      "N": 50,
+      "ttl": 3,
+      "join_s": 0.13,
+      "peer_table_min": 4,
+      "peer_table_median": 25,
+      "peer_table_max": 45,
+      "put_s": 2.38,
+      "STORE_messages": 1338,
+      "replicas": 50,
+      "replica_coverage": 1.0,
+      "find_asks": 10,
+      "find_success": 8,
+      "FIND_messages_avg": 2079.7,
+      "duplicate_DATA": 0,
+      "could_not_contact_lines": 5158,
+      "per_ask": [
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 2990
+        },
+        {
+          "hops_to_owner": 2,
+          "found": true,
+          "FIND_messages": 2031
+        },
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 3141
+        },
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 2958
+        },
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 2793
+        },
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 2270
+        },
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 2870
+        },
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 1147
+        },
+        {
+          "hops_to_owner": 2,
+          "found": false,
+          "FIND_messages": 579
+        },
+        {
+          "hops_to_owner": 2,
+          "found": false,
+          "FIND_messages": 18
+        }
+      ],
+      "nodes_reachable_from_publisher": 50
+    },
+    {
+      "N": 50,
+      "ttl": 4,
+      "join_s": 0.12,
+      "peer_table_min": 5,
+      "peer_table_median": 23,
+      "peer_table_max": 44,
+      "put_s": 2.35,
+      "STORE_messages": 1255,
+      "replicas": 50,
+      "replica_coverage": 1.0,
+      "find_asks": 10,
+      "find_success": 8,
+      "FIND_messages_avg": 1981.9,
+      "duplicate_DATA": 1,
+      "could_not_contact_lines": 2873,
+      "per_ask": [
+        {
+          "hops_to_owner": 2,
+          "found": true,
+          "FIND_messages": 2047
+        },
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 2205
+        },
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 2442
+        },
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 2166
+        },
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 1920
+        },
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 2293
+        },
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 3135
+        },
+        {
+          "hops_to_owner": 1,
+          "found": false,
+          "FIND_messages": 1414
+        },
+        {
+          "hops_to_owner": 1,
+          "found": false,
+          "FIND_messages": 81
+        },
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 2116
+        }
+      ],
+      "nodes_reachable_from_publisher": 50
+    },
+    {
+      "N": 50,
+      "ttl": 6,
+      "join_s": 0.11,
+      "peer_table_min": 3,
+      "peer_table_median": 25,
+      "peer_table_max": 47,
+      "put_s": 2.37,
+      "STORE_messages": 1406,
+      "replicas": 50,
+      "replica_coverage": 1.0,
+      "find_asks": 10,
+      "find_success": 8,
+      "FIND_messages_avg": 1900.7,
+      "duplicate_DATA": 1,
+      "could_not_contact_lines": 3242,
+      "per_ask": [
+        {
+          "hops_to_owner": 2,
+          "found": true,
+          "FIND_messages": 2482
+        },
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 2265
+        },
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 2215
+        },
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 2263
+        },
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 3205
+        },
+        {
+          "hops_to_owner": 2,
+          "found": true,
+          "FIND_messages": 2078
+        },
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 2423
+        },
+        {
+          "hops_to_owner": 1,
+          "found": true,
+          "FIND_messages": 1536
+        },
+        {
+          "hops_to_owner": 1,
+          "found": false,
+          "FIND_messages": 537
+        },
+        {
+          "hops_to_owner": 2,
+          "found": false,
+          "FIND_messages": 3
+        }
+      ],
+      "nodes_reachable_from_publisher": 50
+    }
+  ]
+}

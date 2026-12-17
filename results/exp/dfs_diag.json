@@ -1,0 +1,189 @@
+{
+  "seed": 1001,
+  "hops_to_owner": 3,
+  "found": false,
+  "DEFAULT_TTL": 4,
+  "shortest_path": [
+    17178,
+    17151,
+    17155,
+    17184
+  ],
+  "FIND_arrivals_on_path": {
+    "17151": [
+      {
+        "t": 0.0051,
+        "node": 17151,
+        "ttl": 0,
+        "first": true,
+        "from": 17164
+      },
+      {
+        "t": 0.0098,
+        "node": 17151,
+        "ttl": 0,
+        "first": false,
+        "from": 17170
+      },
+      {
+        "t": 0.0139,
+        "node": 17151,
+        "ttl": 0,
+        "first": false,
+        "from": 17194
+      },
+      {
+        "t": 0.0149,
+        "node": 17151,
+        "ttl": 1,
+        "first": false,
+        "from": 17150
+      },
+      {
+        "t": 0.0189,
+        "node": 17151,
+        "ttl": 0,
+        "first": false,
+        "from": 17185
+      },
+      {
+        "t": 0.0202,
+        "node": 17151,
+        "ttl": 1,
+        "first": false,
+        "from": 17169
+      },
+      {
+        "t": 0.0215,
+        "node": 17151,
+        "ttl": 2,
+        "first": false,
+        "from": 17176
+      },
+      {
+        "t": 0.0245,
+        "node": 17151,
+        "ttl": 2,
+        "first": false,
+        "from": 17182
+      },
+      {
+        "t": 0.0266,
+        "node": 17151,
+        "ttl": 3,
+        "first": false,
+        "from": 17154
+      },
+      {
+        "t": 0.0333,
+        "node": 17151,
+        "ttl": 0,
+        "first": false,
+        "from": 17160
+      },
+      {
+        "t": 0.0368,
+        "node": 17151,
+        "ttl": 0,
+        "first": false,
+        "from": 17162
+      },
+      {
+        "t": 0.0392,
+        "node": 17151,
+        "ttl": 0,
+        "first": false,
+        "from": 17190
+      },
+      {
+        "t": 0.0394,
+        "node": 17151,
+        "ttl": 1,
+        "first": false,
+        "from": 17159
+      },
+      {
+        "t": 0.0399,
+        "node": 17151,
+        "ttl": 2,
+        "first": false,
+        "from": 17167
+      },
+      {
+        "t": 0.0419,
+        "node": 17151,
+        "ttl": 2,
+        "first": false,
+        "from": 17191
+      },
+      {
+        "t": 0.0429,
+        "node": 17151,
+        "ttl": 3,
+        "first": false,
+        "from": 17156
+      },
+      {
+        "t": 0.0479,
+        "node": 17151,
+        "ttl": 0,
+        "first": false,
+        "from": 17161
+      },
+      {
+        "t": 0.0483,
+        "node": 17151,
+        "ttl": 1,
+        "first": false,
+        "from": 17186
+      },
+      {
+        "t": 0.05,
+        "node": 17151,
+        "ttl": 2,
+        "first": false,
+        "from": 17172
+      },
+      {
+        "t": 0.0539,
+        "node": 17151,
+        "ttl": 1,
+        "first": false,
+        "from": 17195
+      },
+      {
+        "t": 0.0552,
+        "node": 17151,
+        "ttl": 2,
+        "first": false,
+        "from": 17177
+      },
+      {
+        "t": 0.0558,
+        "node": 17151,
+        "ttl": 3,
+        "first": false,
+        "from": 17179
+      },
+      {
+        "t": 0.0572,
+        "node": 17151,
+        "ttl": 4,
+        "first": false,
+        "from": 17178
+      }
+    ],
+    "17155": [],
+    "17184": []
+  },
+  "total_FIND_deliveries": 165,
+  "first_deliveries": 30,
+  "duplicate_deliveries": 135,
+  "first_arrival_ttl_histogram": {
+    "0": 8,
+    "1": 8,
+    "2": 5,
+    "3": 6,
+    "4": 3
+  }
+}
